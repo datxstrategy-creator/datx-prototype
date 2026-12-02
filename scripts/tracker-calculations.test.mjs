@@ -20,6 +20,7 @@ test('every displayed value and numerical input matches approved manifest', () =
   assert.equal(Math.round(c.treasuryNavValue*1e9),r.nav);
   assert.equal(c.marketCap,r.capDisplay); assert.equal(Math.round(c.marketCapValue*1e9),r.cap);
   assert.equal(c.marketCapSource, r.capSource);
+  assert.equal(c.marketCapAsOf, r.capAsOf);
   assert.equal(c.mnav,r.mnav); assert.deepEqual(c.holdingInputs,r.inputs);
  }
 });
@@ -38,11 +39,14 @@ test('USD market caps reconcile to source amounts and ECB rates', () => {
   assert.equal(row.cap, Math.round(row.capLocal * USD / local));
  }
 });
-test('pending holdings excluded, aggregate $86,415,828,211 and four assets', () => {
+test('pending and exited positions contribute zero to the four-asset aggregate', () => {
  assert.deepEqual(companies.filter(c=>c.holdings==='Pending verification').map(c=>c.slug), ['bitcoin-group','worksport']);
  assert.ok(companies.filter(c=>c.holdings==='Pending verification').every(c=>c.treasuryNavValue===0&&c.mnav==='-'));
  assert.equal(companies.reduce((sum,c)=>sum+Math.round(c.treasuryNavValue*1e9),0),manifest.aggregate);
- assert.equal((manifest.aggregate/1e9).toFixed(1),'86.4');
+ const exited = companies.find(c=>c.slug==='hyperscale-data');
+ assert.equal(exited.holdingInputs.BTC, 0);
+ assert.equal(exited.treasuryNavValue, 0);
+ assert.equal(exited.mnav, '-');
  assert.deepEqual([...new Set(companies.flatMap(c=>c.assetLabel.split(' / ')))].sort(), ['BTC','ETH','SOL','XRP']);
 });
 

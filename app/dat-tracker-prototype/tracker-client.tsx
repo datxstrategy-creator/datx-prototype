@@ -77,6 +77,7 @@ export type CompanyRecord = {
   marketCap: string;
   marketCapValue: number;
   marketCapSource?: string;
+  marketCapAsOf?: string;
   mnav: string;
   model: string;
   rating: TqsRating | PendingRating;
@@ -225,6 +226,10 @@ function assetTheme(asset: AssetFilter) {
 }
 
 function modelPill(company: CompanyRecord) {
+  if (company.slug === "hyperscale-data" && company.holdingInputs?.BTC === 0) {
+    return "Former Bitcoin Treasury";
+  }
+
   if (company.asset === "Bitcoin") {
     return company.model.includes("Operating") ? "Operating Company" : "Bitcoin Treasury";
   }
@@ -1003,7 +1008,7 @@ function ScorecardModal({
                 {[
                   ["Holdings", company.holdings],
                   ["Treasury NAV", company.treasuryNav],
-                  [publicMode ? "Market Cap (9 Nov)" : "Market Cap", company.marketCap],
+                  ["Market Cap", company.marketCapAsOf ? `${company.marketCap} · ${company.marketCapAsOf}` : company.marketCap],
                   ["mNAV", company.mnav],
                 ].map(([label, value]) => (
                   <div key={label} className="border-t border-datx-line pt-3">
@@ -1220,7 +1225,7 @@ function MethodologyModal({
               Numerical treasury data and analyst-scored qualitative categories
               are treated separately so assumptions remain visible.
               {publicMode
-                ? " Holdings reviewed 10 Nov 2026 and valued at 9 Nov 2026 USD snapshot prices. Market caps are dated 9 Nov 2026. Basic mNAV divides USD equity market cap by covered crypto value using the latest disclosed holdings. See the public methodology and holdings sources for coverage details."
+                ? " Holdings reviewed 2 Dec 2026 and valued at 1 Dec 2026 USD snapshot prices. Market-cap dates are shown per company. Basic mNAV divides USD equity market cap by covered crypto value using the latest disclosed holdings. See the public methodology and holdings sources for coverage details."
                 : ""}
             </p>
           </div>
@@ -1555,7 +1560,7 @@ export function DatTrackerPrototype({
               </button>
               <div className="border border-datx-line bg-datx-panel/60 px-3 py-2 text-xs text-slate-400">
                 {publicMode
-                  ? "Holdings reviewed: 10 Nov 2026"
+                  ? "Holdings reviewed: 2 Dec 2026"
                   : "Last updated: 16 Jul 2026 · Prototype data"}
               </div>
             </div>
@@ -1682,7 +1687,7 @@ export function DatTrackerPrototype({
                     ["Treasury Asset", "asset", "left"],
                     ["Holdings", "holdings", "left"],
                     ["Treasury NAV", "treasuryNav", "right"],
-                    [publicMode ? "Market Cap (9 Nov)" : "Market Cap", "marketCap", "right"],
+                    ["Market Cap", "marketCap", "right"],
                     ["mNAV", "mnav", "right"],
                     ["DATX TQS", "tqs", "right"],
                   ].map(([label, key, align]) => (
@@ -1770,6 +1775,9 @@ export function DatTrackerPrototype({
                       </td>
                       <td className="px-4 py-3 text-right font-mono text-sm text-slate-100">
                         {company.marketCap}
+                        {company.marketCapAsOf && (
+                          <span className="mt-1 block text-xs text-slate-400">{company.marketCapAsOf}</span>
+                        )}
                       </td>
                       <td
                         className={`px-4 py-3 font-mono text-sm text-slate-100 ${
@@ -1887,6 +1895,15 @@ export function DatTrackerPrototype({
                         <NumericStatusValue value={company.treasuryNav} />
                       </p>
                     </div>
+                    {company.marketCapAsOf && (
+                      <div>
+                        <p className="text-xs uppercase tracking-[0.12em] text-slate-500">
+                          Market Cap
+                        </p>
+                        <p className="mt-1 font-mono text-slate-100">{company.marketCap}</p>
+                        <p className="mt-1 text-xs text-slate-400">{company.marketCapAsOf}</p>
+                      </div>
+                    )}
                     <div>
                       <p className="text-xs uppercase tracking-[0.12em] text-slate-500">
                         mNAV

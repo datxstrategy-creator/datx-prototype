@@ -152,17 +152,17 @@ export default function TrackerMethodologyPage() {
         <section className="border-t border-datx-line pt-5 text-sm leading-7 text-slate-400">
           <p>{methodology.disclaimer}</p>
           <p className="mt-3 text-xs text-slate-500">
-            Holdings reviewed on 10 November 2026. Treasury NAV values the covered
-            assets at the 9 November CoinMarketCap snapshot in US dollars
-            (BTC $75,223.15, ETH $2,131.50, SOL $86.55 and XRP $1.0969).
+            Holdings reviewed on 2 December 2026. Treasury NAV values the covered
+            assets at the 1 December CoinGecko-based snapshot at 13:59 UTC in US dollars
+            (BTC $60,587, ETH $1,701.42, SOL $73.19 and XRP $0.950662).
             Holdings dates vary by issuer. The aggregate includes reported equivalents
             where disclosed for DigitalX and DeFi Development. Bitcoin Group and
             Worksport are excluded pending verification of token quantities. Tether
             appears separately as a private-company comparison. Market caps are
-            dated 9 November, with local currencies converted at ECB reference
-            rates. Basic mNAV divides USD equity market cap by the value of covered
+            dated per company, with local currencies converted at 1 December ECB
+            reference rates. Basic mNAV divides USD equity market cap by the value of covered
             crypto holdings and excludes debt, cash and other assets. mNAV is
-            unavailable when token quantities are pending.
+            unavailable when token quantities are pending or covered NAV is zero.
             Company reports retain their original TQS assessment dates. Holdings
             updates do not constitute a new TQS assessment.
           </p>
