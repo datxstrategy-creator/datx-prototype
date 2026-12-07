@@ -564,6 +564,50 @@ const companies: CompanyRecord[] = [
       },
     ],
   },
+  {
+    slug: "remixpoint",
+    name: "Remixpoint",
+    ticker: "3825",
+    exchange: "Tokyo Standard",
+    country: "Japan",
+    asset: "Bitcoin",
+    assetLabel: "BTC",
+    holdingsAsOf: "7 Dec 2026",
+    holdingInputs: {"BTC": 1641.21268614},
+    dataNote: "Estimated from 1,513.70923083 BTC disclosed on 2 December plus the 127.50345531 BTC purchase disclosed on 7 December. The company reported selling its altcoins on 1 September. NAV uses the tracker’s 1 December BTC price for comparison. Market cap uses the ¥185 close and approximately 143.37 million shares, estimated from the September share count and buybacks through November.",
+    holdings: "≈ 1,641.21 BTC",
+    treasuryNav: "≈ $99.4M",
+    treasuryNavValue: 0.099436153,
+    marketCap: "≈ $165.90M",
+    marketCapValue: 0.165904014,
+    mnav: "1.67x",
+    marketCapAsOf: "1 Dec 2026",
+    marketCapSource: "https://stockanalysis.com/quote/tyo/3825/history/",
+    model: "Operating energy company with a Bitcoin treasury and lending program",
+    rating: { status: "pending" },
+    sources: [
+      {
+        label: "Remixpoint additional BTC purchase",
+        url: "https://www.remixpoint.co.jp/corporate/ir/2026/11864",
+        date: "7 Dec 2026",
+      },
+      {
+        label: "Remixpoint holdings and lending disclosure",
+        url: "https://fs2.magicalir.net/tdnet/2026/3825/20261201590047.pdf",
+        date: "2 Dec 2026",
+      },
+      {
+        label: "Remixpoint interim results and share count",
+        url: "https://fs2.magicalir.net/tdnet/2026/3825/20261118582197.pdf",
+        date: "13 Nov 2026",
+      },
+      {
+        label: "Remixpoint share repurchases through November",
+        url: "https://japanir.jp/wp-content/uploads/2026/12/3825-20261201-02.pdf",
+        date: "1 Dec 2026",
+      },
+    ],
+  },
 ];
 
 export const metadata: Metadata = {

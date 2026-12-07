@@ -313,9 +313,31 @@
       "capCurrency": "USD",
       "capSource": "https://stockanalysis.com/stocks/xrpn/market-cap/",
       "capAsOf": "1 Dec 2026"
+    },
+    {
+      "slug": "remixpoint",
+      "holdings": "≈ 1,641.21 BTC",
+      "holdingsAsOf": "7 Dec 2026",
+      "nav": 99436153,
+      "navDisplay": "≈ $99.4M",
+      "cap": 165904014,
+      "capDisplay": "≈ $165.90M",
+      "mnav": "1.67x",
+      "inputs": {
+        "BTC": 1641.21268614
+      },
+      "source": {
+        "label": "Remixpoint additional BTC purchase",
+        "url": "https://www.remixpoint.co.jp/corporate/ir/2026/11864",
+        "date": "7 Dec 2026"
+      },
+      "capLocal": 26523043000,
+      "capCurrency": "JPY",
+      "capSource": "https://stockanalysis.com/quote/tyo/3825/history/",
+      "capAsOf": "1 Dec 2026"
     }
   ],
-  "aggregate": 69722979529,
+  "aggregate": 69822415682,
   "fxPerEuro": {
     "USD": 1.0907,
     "JPY": 174.37,

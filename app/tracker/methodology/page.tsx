@@ -152,7 +152,7 @@ export default function TrackerMethodologyPage() {
         <section className="border-t border-datx-line pt-5 text-sm leading-7 text-slate-400">
           <p>{methodology.disclaimer}</p>
           <p className="mt-3 text-xs text-slate-500">
-            Holdings reviewed on 2 December 2026. Treasury NAV values the covered
+            Holdings reviewed on 2 December 2026. Remixpoint was added on 7 December. Treasury NAV values the covered
             assets at the 1 December CoinGecko-based snapshot at 13:59 UTC in US dollars
             (BTC $60,587, ETH $1,701.42, SOL $73.19 and XRP $0.950662).
             Holdings dates vary by issuer. The aggregate includes reported equivalents
