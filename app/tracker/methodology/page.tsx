@@ -25,7 +25,7 @@ const methodology = {
     { label: "Operating Track Record", max: 2 },
   ],
   disclaimer:
-    "The DATX Treasury Quality Score™ evaluates the quality, resilience, governance, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
+    "The DATX Treasury Quality Score evaluates the quality, resilience, governance, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
 };
 
 export const metadata: Metadata = {
@@ -84,7 +84,7 @@ export default function TrackerMethodologyPage() {
           </nav>
           <p className="eyebrow">DATX TQS Methodology</p>
           <h1 className="mt-4 max-w-4xl text-4xl font-light tracking-tight text-white sm:text-5xl">
-            Treasury Quality Score™ methodology
+            Treasury Quality Score methodology
           </h1>
           <p className="mt-5 max-w-4xl text-sm leading-7 text-slate-400">
             TQS evaluates treasury strategy quality, resilience, governance,

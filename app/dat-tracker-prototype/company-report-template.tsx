@@ -327,7 +327,7 @@ export function CompanyReportContent({
 
             <aside className="rounded-sm border border-datx-line bg-[#091522] p-5">
               <p className="text-xs font-semibold uppercase tracking-[0.16em] text-datx-accent">
-                DATX Treasury Quality Score™
+                DATX Treasury Quality Score
               </p>
               <div className="mt-4 flex items-end justify-between gap-4">
                 <div>

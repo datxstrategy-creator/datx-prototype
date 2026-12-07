@@ -227,7 +227,7 @@ export const companyReports: Record<string, CompanyReport> = {
     grade: "A",
     confidence: 5,
     disclaimer:
-      "The DATX Treasury Quality Score™ evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
+      "The DATX Treasury Quality Score evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
     categories: [
       {
         label: "Treasury Rationale",
@@ -480,7 +480,7 @@ export const companyReports: Record<string, CompanyReport> = {
     grade: "A-",
     confidence: 4,
     disclaimer:
-      "The DATX Treasury Quality Score™ evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
+      "The DATX Treasury Quality Score evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
     categories: [
       {
         label: "Treasury Rationale",
@@ -713,7 +713,7 @@ export const companyReports: Record<string, CompanyReport> = {
     grade: "B+",
     confidence: 5,
     disclaimer:
-      "The DATX Treasury Quality Score™ evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
+      "The DATX Treasury Quality Score evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
     categories: [
       {
         label: "Treasury Rationale",
@@ -951,7 +951,7 @@ export const companyReports: Record<string, CompanyReport> = {
     grade: "B+",
     confidence: 4,
     disclaimer:
-      "The DATX Treasury Quality Score™ evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
+      "The DATX Treasury Quality Score evaluates the quality, resilience, governance, execution, shareholder alignment, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
     reviewNotice:
       "Historical market snapshot as of 30 September 2026. Corporate BTC/XRP holdings, Treasury NAV and mNAV remain pending verification and are excluded from the aggregate. The shareholder BTC/XRP benefit program is not corporate treasury holdings. Market cap is approximately $92.1M. The existing TQS score is retained pending a full reassessment.",
     categories: [

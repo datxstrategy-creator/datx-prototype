@@ -14,7 +14,7 @@ export function generateStaticParams() {
 
 function reportMetadata(report: CompanyReport): Metadata {
   const title = `${report.companyName} TQS Company Report | DATX Tracker`;
-  const description = `${report.companyName} DATX Treasury Quality Score™ company report and category analysis.`;
+  const description = `${report.companyName} DATX Treasury Quality Score company report and category analysis.`;
   const url = `${baseUrl}/tracker/companies/${report.slug}`;
 
   return {
@@ -75,7 +75,7 @@ export default async function CompanyReportPage({
   }
 
   const url = `${baseUrl}/tracker/companies/${report.slug}`;
-  const description = `${report.companyName} DATX Treasury Quality Score™ company report and category analysis.`;
+  const description = `${report.companyName} DATX Treasury Quality Score company report and category analysis.`;
   const structuredData = [
     {
       "@context": "https://schema.org",

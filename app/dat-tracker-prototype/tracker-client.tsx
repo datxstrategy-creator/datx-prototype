@@ -117,7 +117,7 @@ const methodology = {
     { label: "Operating Track Record", max: 2 },
   ],
   disclaimer:
-    "The DATX Treasury Quality Score™ evaluates the quality, resilience, governance, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
+    "The DATX Treasury Quality Score evaluates the quality, resilience, governance, and long-term sustainability of a digital asset treasury strategy. It is not a prediction of share-price performance or investment advice.",
 };
 
 type SortKey =
@@ -143,7 +143,7 @@ const allModels = "All Treasury Models";
 const confidenceHelp =
   "Confidence reflects the amount, quality, and maturity of publicly available evidence supporting the rating.";
 const tqsHelp =
-  "DATX Treasury Quality Score™ evaluates treasury strategy quality, resilience, governance, execution, and long-term sustainability.";
+  "DATX Treasury Quality Score evaluates treasury strategy quality, resilience, governance, execution, and long-term sustainability.";
 const pendingHelp =
   "TQS Pending means DATX has not completed a public Treasury Quality Score for this company.";
 const treasuryAssessmentHref = "/";
@@ -963,7 +963,7 @@ function ScorecardModal({
           </div>
           <div className="w-full rounded-sm border border-datx-line bg-[#091522] p-4 lg:max-w-sm">
             <p className="text-xs font-semibold uppercase tracking-[0.16em] text-datx-accent">
-              DATX Treasury Quality Score™
+              DATX Treasury Quality Score
             </p>
             <div className="mt-4 flex items-end justify-between gap-4">
               <div>
