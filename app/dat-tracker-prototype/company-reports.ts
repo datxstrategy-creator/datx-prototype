@@ -34,6 +34,7 @@ export type CompanyReport = {
   confidence: number;
   disclaimer: string;
   reviewNotice?: string;
+  sources?: { label: string; url: string; date: string }[];
   categories: ReportCategory[];
   obsSubcategories: ReportSubcategory[];
   verdict: {
@@ -46,6 +47,171 @@ export type CompanyReport = {
 };
 
 export const companyReports: Record<string, CompanyReport> = {
+  "bitmine-immersion": {
+    "slug": "bitmine-immersion",
+    "companyName": "BitMine Immersion Technologies",
+    "ticker": "BMNR",
+    "exchange": "NYSE",
+    "country": "United States",
+    "treasuryModel": "Ethereum treasury and staking infrastructure",
+    "primaryAsset": "ETH",
+    "lastReviewed": "8 December 2026",
+    "score": 74,
+    "maxScore": 100,
+    "grade": "B",
+    "confidence": 4,
+    "disclaimer": "The DATX Treasury Quality Score evaluates treasury strategy quality and resilience. It does not predict equity performance or provide investment advice.",
+    "reviewNotice": "Assessment dated 8 December 2026. Holdings and liquidity figures come from the 7 December disclosure, which reports balances as of 6 December. The tracker values ETH and BTC at its common USD price snapshot.",
+    "categories": [
+      {
+        "label": "Treasury Rationale",
+        "title": "Treasury Rationale",
+        "max": 10,
+        "score": 9,
+        "assessment": "Clear and coherent",
+        "paragraphs": [
+          "The stated goal of holding about 5% of ETH supply gives investors a clear measure of progress. Native staking and MAVAN connect the ETH reserve to a revenue-generating use."
+        ],
+        "datxAssessment": "The rationale earns 9 points. The company has yet to establish how it will allocate capital after reaching its accumulation target."
+      },
+      {
+        "label": "Capital Structure",
+        "title": "Capital Structure",
+        "max": 10,
+        "score": 8,
+        "assessment": "Substantial equity cushion",
+        "paragraphs": [
+          "The August 31 balance sheet shows substantial common equity relative to senior obligations. The 3.5 million redeemable Series A preferred shares carry a 9.5% cumulative dividend on a $100 stated amount, representing a $350 million liquidation preference at fiscal year-end."
+        ],
+        "datxAssessment": "The equity cushion supports the score. Preferred dividends and redemption terms reduce the flexibility available to common shareholders."
+      },
+      {
+        "label": "Funding & Capital Markets",
+        "title": "Funding & Capital Markets",
+        "max": 10,
+        "score": 8,
+        "assessment": "Demonstrated market access",
+        "paragraphs": [
+          "BitMine has scaled through common stock issuance, including at-the-market sales, and raised $280 million gross in its Series A offering."
+        ],
+        "datxAssessment": "Funding capacity is demonstrated. Issuing common shares while they trade below treasury value can dilute existing shareholders, and market access can weaken in a drawdown."
+      },
+      {
+        "label": "Operating Business Strength",
+        "title": "Operating Business Strength",
+        "max": 10,
+        "score": 6,
+        "assessment": "Staking operation with limited diversification",
+        "paragraphs": [
+          "MAVAN supports third-party staking services in addition to the company’s own validators. Fiscal 2026 operating activities used $305.1 million in cash. The $6.3 billion net loss was driven mainly by unrealized digital asset losses."
+        ],
+        "datxAssessment": "Staking provides an operating activity tied to the treasury strategy. Cash generation and diversification remain limited, and staking revenue is sensitive to ETH prices."
+      },
+      {
+        "label": "Liquidity & Resilience",
+        "title": "Liquidity & Resilience",
+        "max": 20,
+        "score": 14,
+        "assessment": "Liquidity depends on staking exits",
+        "paragraphs": [
+          "BitMine reported $359 million in cash and marketable securities and 5,227,037 ETH staked as of December 6, about 85.7% of its 6,101,827 ETH. Validator exit queues can delay access to staked ETH, and the cash and securities figure does not establish unrestricted cash available on demand."
+        ],
+        "datxAssessment": "Liquid reserves and unstaked ETH support resilience. Concentrated exposure, staking exit delays and preferred cash obligations reduce the score."
+      },
+      {
+        "label": "Governance & Risk Controls",
+        "title": "Governance & Risk Controls",
+        "max": 15,
+        "score": 9,
+        "assessment": "Remediation still in progress",
+        "paragraphs": [
+          "Management disclosed material weaknesses in internal control over financial reporting and concluded disclosure controls were ineffective at August 31. The filing describes remediation efforts, including external advisers and changes to financial reporting systems."
+        ],
+        "datxAssessment": "The disclosure and remediation work earn credit. The score reflects the weaknesses still reported at fiscal year-end and the custody and validator risks that come with a large staked position."
+      },
+      {
+        "label": "Execution & Transparency",
+        "title": "Execution & Transparency",
+        "max": 15,
+        "score": 13,
+        "assessment": "Regular, specific disclosures",
+        "paragraphs": [
+          "The December 7 SEC exhibit gives dated ETH, BTC and staked ETH balances. BitMine reported reaching 4.99% of ETH supply and separates strategic equity investments and cash from token quantities."
+        ],
+        "datxAssessment": "Execution is strong on accumulation and reporting. More disclosure on validator concentration, custody and the reconciliation from staking rewards to cash would improve the score."
+      },
+      {
+        "label": "Shareholder Alignment",
+        "title": "Shareholder Alignment",
+        "max": 10,
+        "score": 7,
+        "assessment": "Per-share economics matter",
+        "paragraphs": [
+          "The preferred financing carries claims senior to common equity, and gross token growth can coexist with dilution. The relevant measures for common holders are ETH per fully diluted share and residual treasury value after senior claims."
+        ],
+        "datxAssessment": "Regular disclosures help common shareholders evaluate the strategy. Dilution discipline and clearer reporting on the residual claim would strengthen alignment."
+      }
+    ],
+    "obsSubcategories": [
+      {
+        "label": "Profitability & Cash Generation",
+        "max": 3,
+        "score": 1,
+        "explanation": "Fiscal 2026 operating cash flow was negative."
+      },
+      {
+        "label": "Strategic Fit",
+        "max": 3,
+        "score": 3,
+        "explanation": "MAVAN and native staking make direct use of the ETH treasury."
+      },
+      {
+        "label": "Business Diversification",
+        "max": 2,
+        "score": 1,
+        "explanation": "Third-party staking and legacy mining contribute activity while leaving results closely tied to crypto markets."
+      },
+      {
+        "label": "Operating Track Record",
+        "max": 2,
+        "score": 1,
+        "explanation": "Staking is deployed at scale, with a short track record for the current model."
+      }
+    ],
+    "verdict": {
+      "summary": "BitMine has built a large Ethereum treasury and put most of it to work through staking. Its ETH concentration, limited cash generation and unresolved financial reporting control weaknesses constrain the rating.",
+      "paragraphs": [
+        "The score gives credit for a clear strategy, access to capital and a large, active staking operation. The largest deductions come from staking liquidity and ETH concentration, financial reporting controls and uncertainty about cash generation outside staking."
+      ]
+    },
+    "strengths": [
+      "Clear Ethereum treasury strategy and regular holdings disclosures.",
+      "Large staking operation with an institutional services platform.",
+      "Demonstrated access to common and preferred equity financing."
+    ],
+    "risks": [
+      "ETH price declines can reduce treasury value and dollar-denominated staking income at the same time.",
+      "Validator exits can take time, and staking exposes the company to slashing and operational risks.",
+      "Cumulative preferred dividends, common equity dilution and unresolved financial reporting control weaknesses."
+    ],
+    "improvements": [
+      "Demonstrate remediation of the financial reporting control weaknesses.",
+      "Publish liquidity stress tests covering validator exits, operating outflows and preferred dividends.",
+      "Report fully diluted ETH per share after senior claims and reconcile any changes to issuance and staking."
+    ],
+    "sources": [
+      {
+        "label": "BitMine December 7 treasury update (SEC exhibit)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm",
+        "date": "7 Dec 2026"
+      },
+      {
+        "label": "BitMine fiscal 2026 Form 10-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1829311/000162828026072846/bmnr-20260831.htm",
+        "date": "Fiscal year ended 31 Aug 2026"
+      }
+    ]
+  },
   strategy: {
     slug: "strategy",
     reviewNotice: "Historical market snapshot as of 30 September 2026. 847,666 BTC; Treasury NAV $70.96B; market cap $53.97B; mNAV 0.76x. See the tracker for the latest holdings. The TQS assessment date is shown above.",

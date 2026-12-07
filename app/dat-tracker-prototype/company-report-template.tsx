@@ -572,6 +572,19 @@ export function CompanyReportContent({
           ))}
         </section>
 
+        {report.sources?.length ? (
+          <SectionCard title="Sources">
+            <ul className="space-y-2 text-sm text-slate-300">
+              {report.sources.map((source) => (
+                <li key={source.url}>
+                  <a className="text-datx-accent underline" href={source.url}>{source.label}</a>
+                  {" · "}{source.date}
+                </li>
+              ))}
+            </ul>
+          </SectionCard>
+        ) : null}
+
         <ReportEngagementCta publicMode={publicMode} />
 
         <section className="border-t border-datx-line pt-6 text-sm leading-7 text-slate-400">
