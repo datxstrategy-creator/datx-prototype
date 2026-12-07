@@ -470,7 +470,7 @@ function TqsSortHeader({
         onClick={() => onSort("tqs")}
         type="button"
       >
-        <span className="whitespace-nowrap">DATX TQS</span>
+        <span className="whitespace-nowrap">TQS</span>
         <span aria-hidden="true" className={active ? "text-datx-gold" : ""}>
           {active ? (sort.direction === "asc" ? "▲" : "▼") : "↕"}
         </span>
@@ -1693,7 +1693,7 @@ export function DatTrackerPrototype({
                     ["Treasury NAV", "treasuryNav", "right"],
                     ["Market Cap", "marketCap", "right"],
                     ["mNAV", "mnav", "right"],
-                    ["DATX TQS", "tqs", "right"],
+                    ["TQS", "tqs", "right"],
                   ].map(([label, key, align]) => (
                     <th
                       className={`px-4 py-3 ${key === "tqs" ? "bg-teal-400/5" : ""}`}
