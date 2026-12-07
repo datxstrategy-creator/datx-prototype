@@ -1134,11 +1134,13 @@ function ScorecardModal({
   );
 }
 
+type SnapshotDates = { date: string; priceDate: string };
+
 function MethodologyModal({
-  publicMode,
+  snapshotDates,
   onClose,
 }: {
-  publicMode: boolean;
+  snapshotDates?: SnapshotDates;
   onClose: () => void;
 }) {
   return (
@@ -1224,8 +1226,8 @@ function MethodologyModal({
             <p className="mt-3 text-sm leading-7 text-slate-400">
               Numerical treasury data and analyst-scored qualitative categories
               are treated separately so assumptions remain visible.
-              {publicMode
-                ? " Holdings reviewed 2 Dec 2026 and valued at 1 Dec 2026 USD snapshot prices. Market-cap dates are shown per company. Basic mNAV divides USD equity market cap by covered crypto value using the latest disclosed holdings. See the public methodology and holdings sources for coverage details."
+              {snapshotDates
+                ? ` Holdings reviewed ${snapshotDates.date} and valued at ${snapshotDates.priceDate} USD snapshot prices. Market-cap dates are shown per company. Basic mNAV divides USD equity market cap by covered crypto value using the latest disclosed holdings. See the public methodology and holdings sources for coverage details.`
                 : ""}
             </p>
           </div>
@@ -1314,10 +1316,12 @@ export function DatTrackerPrototype({
   companies,
   basePath = defaultTrackerBasePath,
   publicMode = false,
+  snapshotDates,
 }: {
   companies: CompanyRecord[];
   basePath?: string;
   publicMode?: boolean;
+  snapshotDates?: SnapshotDates;
 }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -1559,8 +1563,8 @@ export function DatTrackerPrototype({
                 Methodology
               </button>
               <div className="border border-datx-line bg-datx-panel/60 px-3 py-2 text-xs text-slate-400">
-                {publicMode
-                  ? "Holdings reviewed: 2 Dec 2026"
+                {snapshotDates
+                  ? `Holdings reviewed: ${snapshotDates.date}`
                   : "Last updated: 16 Jul 2026 · Prototype data"}
               </div>
             </div>
@@ -1954,7 +1958,7 @@ export function DatTrackerPrototype({
 
       {methodologyOpen ? (
         <MethodologyModal
-          publicMode={publicMode}
+          snapshotDates={snapshotDates}
           onClose={() => setMethodologyOpen(false)}
         />
       ) : null}
