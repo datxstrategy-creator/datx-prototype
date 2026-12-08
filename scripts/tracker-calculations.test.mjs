@@ -5,11 +5,11 @@ const manifest = JSON.parse(readFileSync(new URL('./approved-snapshot.json', imp
 const source = readFileSync(new URL('../app/tracker/page.tsx', import.meta.url), 'utf8');
 const literal = source.split('const companies: CompanyRecord[] = ')[1].split('\n];')[0] + '\n]';
 const companies = Function('categories', `return ${literal}`)((scores) => scores);
-test('15 public companies including Remixpoint and Evernorth and five TQS scores', () => {
+test('15 public companies including Remixpoint and Evernorth and six TQS scores', () => {
  assert.equal(companies.length, 15);
  assert.deepEqual(companies.map(c=>c.slug), manifest.rows.map(c=>c.slug));
- assert.deepEqual(companies.filter(c=>c.rating.status==='rated').map(c=>[c.rating.score,c.rating.grade]), [[84,'A'],[82,'A-'],[79,'B+'],[76,'B+'],[74,'B']]);
- assert.equal(companies.filter(c=>c.rating.status==='pending').length,10);
+ assert.deepEqual(companies.filter(c=>c.rating.status==='rated').map(c=>[c.rating.score,c.rating.grade]), [[84,'A'],[82,'A-'],[79,'B+'],[76,'B+'],[74,'B'],[74,'B']]);
+ assert.equal(companies.filter(c=>c.rating.status==='pending').length,9);
 });
 test('every displayed value and numerical input matches approved manifest', () => {
  for (const r of manifest.rows) {

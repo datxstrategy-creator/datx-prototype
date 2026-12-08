@@ -208,20 +208,20 @@
     },
     {
       "slug": "strive",
-      "holdings": "43,452 BTC",
-      "holdingsAsOf": "27 Nov 2026",
-      "nav": 2632626324,
-      "navDisplay": "$2.63B",
+      "holdings": "44,210.2 BTC",
+      "holdingsAsOf": "7 Dec 2026",
+      "nav": 2678563387,
+      "navDisplay": "$2.68B",
       "cap": 1890000000,
       "capDisplay": "$1.89B",
-      "mnav": "0.72x",
+      "mnav": "0.71x",
       "inputs": {
-        "BTC": 43452
+        "BTC": 44210.2
       },
       "source": {
-        "label": "Strive Form 8-K",
-        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123/asst-20261130.htm",
-        "date": "30 Nov 2026"
+        "label": "Strive Form 8-K/A: settled BTC purchase",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077662/asst-20261207.htm",
+        "date": "7 Dec 2026"
       },
       "capLocal": 1890000000,
       "capCurrency": "USD",
@@ -337,7 +337,7 @@
       "capAsOf": "1 Dec 2026"
     }
   ],
-  "aggregate": 69837087026,
+  "aggregate": 69883024089,
   "fxPerEuro": {
     "USD": 1.0907,
     "JPY": 174.37,

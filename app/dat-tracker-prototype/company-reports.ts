@@ -47,6 +47,186 @@ export type CompanyReport = {
 };
 
 export const companyReports: Record<string, CompanyReport> = {
+  strive: {
+    "slug": "strive",
+    "companyName": "Strive, Inc.",
+    "ticker": "ASST",
+    "exchange": "NASDAQ",
+    "country": "United States",
+    "treasuryModel": "Bitcoin treasury financed through common and preferred equity",
+    "primaryAsset": "BTC",
+    "lastReviewed": "8 December 2026",
+    "score": 74,
+    "maxScore": 100,
+    "grade": "B",
+    "confidence": 4,
+    "disclaimer": "The DATX Treasury Quality Score evaluates treasury strategy quality and resilience. It does not predict equity performance or provide investment advice.",
+    "reviewNotice": "Assessment dated 8 December 2026. The BTC balance reflects the 7 December settlement. Cash, STRC and share counts are from the 4 December snapshot. DATX tracker NAV values BTC at its common 1 December price snapshot.",
+    "categories": [
+      {
+        "label": "Treasury Rationale",
+        "title": "Treasury Rationale",
+        "max": 10,
+        "score": 9,
+        "assessment": "Clear Bitcoin mandate",
+        "paragraphs": [
+          "Strive’s strategy centers on increasing the Bitcoin backing of its common shares. The December 7 amendment confirms 44,210.2 BTC after settlement of the approximately 667.85 BTC purchase for $30 million."
+        ],
+        "datxAssessment": "The explicit asset mandate and per-share targets earn a high score. The benefit to common holders depends on what financing costs and dilution accompany each purchase."
+      },
+      {
+        "label": "Capital Structure",
+        "title": "Capital Structure",
+        "max": 10,
+        "score": 6,
+        "assessment": "Large senior preferred claims",
+        "paragraphs": [
+          "Strive reported roughly 14.03 million SATA shares and 7.18 million SATS shares outstanding as of December 4. December’s annualized rates were 13.25% for SATA and 15.00% for SATS."
+        ],
+        "datxAssessment": "Perpetual preferred financing reduces near-term principal refinancing pressure. Cumulative dividends and claims senior to common equity reduce the residual value and flexibility available to common holders."
+      },
+      {
+        "label": "Funding & Capital Markets",
+        "title": "Funding & Capital Markets",
+        "max": 10,
+        "score": 9,
+        "assessment": "Proven ability to raise capital",
+        "paragraphs": [
+          "The October SATS offering raised approximately $609 million net. Strive also uses common and preferred at-the-market programs and has raised financing through more than one security."
+        ],
+        "datxAssessment": "The scale and variety of funding channels earn a high score. The cost of preferred funding is substantial and access can deteriorate during a market drawdown."
+      },
+      {
+        "label": "Operating Business Strength",
+        "title": "Operating Business Strength",
+        "max": 10,
+        "score": 5,
+        "assessment": "Small cash contribution relative to treasury commitments",
+        "paragraphs": [
+          "Asset management and the acquired Semler healthcare business provide activity outside the BTC reserve. Cash used in operating activities was $49.5 million in the nine months ended September 30."
+        ],
+        "datxAssessment": "The underlying businesses add diversification. They have yet to demonstrate enough aggregate cash generation to support the treasury’s ongoing funding costs."
+      },
+      {
+        "label": "Liquidity & Resilience",
+        "title": "Liquidity & Resilience",
+        "max": 20,
+        "score": 14,
+        "assessment": "Meaningful reserve with high cash demands",
+        "paragraphs": [
+          "On December 4, Strive reported $454.2 million of cash and cash equivalents and 505,000 shares of Strategy’s STRC preferred, held at a reported fair value of $44.0 million. Those figures predate the $30 million BTC settlement. Applying the December rates to December 4 share counts and $100 stated amounts gives about $294 million in annualized preferred dividends before share or rate changes."
+        ],
+        "datxAssessment": "Reported liquidity provides a cushion. Recurring dividends and operating outflows can deplete it, while STRC adds market and issuer risk. The dividend estimate is illustrative because rates, share counts and board declarations can change."
+      },
+      {
+        "label": "Governance & Risk Controls",
+        "title": "Governance & Risk Controls",
+        "max": 15,
+        "score": 11,
+        "assessment": "Evidence of reporting discipline",
+        "paragraphs": [
+          "Management reported effective disclosure controls as of September 30. The December 7 amendment corrected common share sales from the original filing and confirmed the completed BTC settlement."
+        ],
+        "datxAssessment": "Quarterly controls and prompt correction support the score. More visibility into custody concentration, board-approved liquidity limits and stress scenarios would strengthen it."
+      },
+      {
+        "label": "Execution & Transparency",
+        "title": "Execution & Transparency",
+        "max": 15,
+        "score": 13,
+        "assessment": "Detailed treasury disclosures",
+        "paragraphs": [
+          "Strive provides dated updates on BTC balances, cash, STRC, share counts and issuance. The amended filing distinguishes the settled December 7 purchase from the earlier December 4 balance."
+        ],
+        "datxAssessment": "Regular reporting and disclosed settlement status support the score. A standard reconciliation from each financing to changes in cash, net treasury value and common-share exposure would improve comparability."
+      },
+      {
+        "label": "Shareholder Alignment",
+        "title": "Shareholder Alignment",
+        "max": 10,
+        "score": 7,
+        "assessment": "Per-share reporting with costly senior capital",
+        "paragraphs": [
+          "Strive reports BTC yield and Bitcoin per assumed diluted share. These measures track token exposure, while the value accruing to common holders also depends on senior preferred claims, dividends and future dilution."
+        ],
+        "datxAssessment": "Per-share disclosure is useful. The rating would improve with a recurring bridge to net treasury value per diluted share and clear thresholds for issuing equity during a discount."
+      }
+    ],
+    "obsSubcategories": [
+      {
+        "label": "Profitability & Cash Generation",
+        "max": 3,
+        "score": 1,
+        "explanation": "Consolidated operating cash flow was negative for the first nine months of 2026."
+      },
+      {
+        "label": "Strategic Fit",
+        "max": 3,
+        "score": 2,
+        "explanation": "Asset management is related to the investment strategy. Healthcare is a separate operating activity."
+      },
+      {
+        "label": "Business Diversification",
+        "max": 2,
+        "score": 1,
+        "explanation": "Asset management and healthcare diversify operations, while financial exposure remains BTC-dominated."
+      },
+      {
+        "label": "Operating Track Record",
+        "max": 2,
+        "score": 1,
+        "explanation": "The current BTC treasury and preferred-financing model has a limited track record across market cycles."
+      }
+    ],
+    "verdict": {
+      "summary": "Strive has a clear Bitcoin accumulation strategy and has raised substantial capital through preferred equity. High cash dividend costs, negative operating cash flow and a concentrated balance sheet limit the protection available to common shareholders.",
+      "paragraphs": [
+        "The main question is whether new financings increase net treasury value per diluted common share after preferred claims. BTC growth, liquidity and the cash cost of capital need to be evaluated together."
+      ]
+    },
+    "strengths": [
+      "Clear BTC accumulation strategy with per-share metrics.",
+      "Demonstrated access to common and preferred equity markets.",
+      "Regular disclosure of BTC, cash, STRC and shares outstanding."
+    ],
+    "risks": [
+      "High preferred dividends and senior claims reduce common-equity flexibility.",
+      "BTC drawdowns and STRC price declines can reduce balance-sheet value together.",
+      "Negative operating cash flow and reliance on capital markets for expansion."
+    ],
+    "improvements": [
+      "Publish a liquidity stress test that reconciles unrestricted cash, dividends and operating outflows.",
+      "Report net BTC value per fully diluted share after senior claims alongside gross BTC per share.",
+      "Show the pro forma effect of major financings and purchases on liquidity and common-equity value."
+    ],
+    "sources": [
+      {
+        "label": "Strive Form 8-K/A: settled BTC purchase",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077662/asst-20261207.htm",
+        "date": "7 Dec 2026"
+      },
+      {
+        "label": "Strive Form 8-K: cash, STRC and outstanding shares",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm",
+        "date": "7 Dec 2026"
+      },
+      {
+        "label": "Strive Q3 2026 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026071332/asst-20260930.htm",
+        "date": "6 Nov 2026"
+      },
+      {
+        "label": "Strive Q3 earnings and SATS offering update",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026071331/striveincq32026earningsrel.htm",
+        "date": "6 Nov 2026"
+      },
+      {
+        "label": "Strive Form 8-K: December preferred dividends",
+        "url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026073033/asst-20261111.htm",
+        "date": "11 Nov 2026"
+      }
+    ]
+  },
   "bitmine-immersion": {
     "slug": "bitmine-immersion",
     "companyName": "BitMine Immersion Technologies",

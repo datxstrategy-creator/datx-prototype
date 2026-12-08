@@ -32,6 +32,7 @@ export type ScoreCategory = {
 const publishedReports = [
   { name: "Strategy", slug: "strategy" },
   { name: "BitMine", slug: "bitmine-immersion" },
+  { name: "Strive", slug: "strive" },
   { name: "DigitalX", slug: "digitalx" },
   { name: "Metaplanet", slug: "metaplanet" },
   { name: "gumi Inc.", slug: "gumi" },
@@ -921,7 +922,8 @@ function ScorecardModal({
     company.slug === "digitalx" ||
     company.slug === "metaplanet" ||
     company.slug === "gumi" ||
-    company.slug === "bitmine-immersion"
+    company.slug === "bitmine-immersion" ||
+    company.slug === "strive"
       ? `${basePath}/companies/${company.slug}`
       : undefined;
 
