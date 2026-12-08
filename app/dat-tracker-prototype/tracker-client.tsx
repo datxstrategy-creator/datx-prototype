@@ -12,7 +12,7 @@ import {
 } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { createPortal } from "react-dom";
 
 export type AssetFilter =
@@ -1118,9 +1118,6 @@ function ScorecardModal({
               Full Company Report Coming Soon
             </button>
           )}
-          <button className="button-secondary" type="button">
-            Compare Companies
-          </button>
           <button className="button-secondary" onClick={onOpenMethodology} type="button">
             View Methodology
           </button>
@@ -1325,8 +1322,6 @@ export function DatTrackerPrototype({
   publicMode?: boolean;
   snapshotDates?: SnapshotDates;
 }) {
-  const router = useRouter();
-  const pathname = usePathname();
   const searchParams = useSearchParams();
   const [query, setQuery] = useState("");
   const [asset, setAsset] = useState<AssetFilter>("All Assets");
@@ -1340,7 +1335,6 @@ export function DatTrackerPrototype({
   const [methodologyOpen, setMethodologyOpen] = useState(false);
   const [priorityCoverageCompany, setPriorityCoverageCompany] =
     useState<CompanyRecord | null>(null);
-  const openedByClickRef = useRef(false);
 
   const activeCompanySlug = searchParams.get("company");
   const activeCompany = companies.find(
@@ -1466,22 +1460,17 @@ export function DatTrackerPrototype({
     };
   }, [companies]);
 
-  const setCompanyInUrl = useCallback(
-    (slug: string) => {
-      openedByClickRef.current = true;
-      router.push(`${pathname}?company=${slug}`, { scroll: false });
-    },
-    [pathname, router],
-  );
+  const setCompanyInUrl = useCallback((slug: string) => {
+    const url = new URL(window.location.href);
+    url.searchParams.set("company", slug);
+    window.history.pushState(null, "", url);
+  }, []);
 
   const closeCompanyModal = useCallback(() => {
-    if (openedByClickRef.current) {
-      openedByClickRef.current = false;
-      router.back();
-    } else {
-      router.replace(pathname, { scroll: false });
-    }
-  }, [pathname, router]);
+    const url = new URL(window.location.href);
+    url.searchParams.delete("company");
+    window.history.replaceState(null, "", url);
+  }, []);
 
   function handleSort(key: SortKey) {
     setSort((current) =>
