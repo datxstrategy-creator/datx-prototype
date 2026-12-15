@@ -18,6 +18,7 @@ const publishedReports = [
   { name: "BitMine", slug: "bitmine-immersion" },
   { name: "Strive", slug: "strive" },
   { name: "Sharplink", slug: "sharplink-gaming" },
+  { name: "Evernorth", slug: "evernorth" },
   { name: "DigitalX", slug: "digitalx" },
   { name: "Metaplanet", slug: "metaplanet" },
   { name: "gumi Inc.", slug: "gumi" },
@@ -617,7 +618,31 @@ const companies: CompanyRecord[] = [
     marketCapAsOf: "1 Dec 2026",
     marketCapSource: "https://stockanalysis.com/stocks/xrpn/market-cap/",
     model: "XRP treasury and institutional deployment",
-    rating: { status: "pending" },
+    rating: {
+      "status": "rated",
+      "score": 66,
+      "grade": "B",
+      "confidence": 3,
+      "lastReviewed": "15 December 2026",
+      "analystSummary": "Evernorth earns 66/100 for a clear XRP-per-share mandate, demonstrated access to launch capital and named institutional partners. Concentration in XRP and limited evidence on realized yield and current liquidity constrain the score.",
+      "treasuryModel": "XRP treasury and institutional deployment",
+      "strengths": [
+        "Clear attributable XRP-per-share objective.",
+        "Demonstrated launch funding.",
+        "Named institutional execution partners."
+      ],
+      "risks": [
+        "XRP concentration and limited public operating history.",
+        "Convertible debt and warrants can dilute common equity.",
+        "Limited disclosure of current deployable reserves and realized yield."
+      ],
+      "improvements": [
+        "Reconcile attributable XRP, unrestricted cash and diluted shares at the same date.",
+        "Report deployment, withdrawal terms and realized yield after costs.",
+        "Explain the per-share effects of conversions, warrant exercises and future financing."
+      ],
+      categories: categories([9, 6, 8, 3, 13, 9, 11, 7]),
+    },
     sources: [
       {
         label: "Evernorth prospectus filed with the SEC",

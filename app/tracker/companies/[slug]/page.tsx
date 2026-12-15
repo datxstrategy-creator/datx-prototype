@@ -92,7 +92,7 @@ export default async function CompanyReportPage({
       description,
       url,
       mainEntityOfPage: url,
-      dateModified: slug === "sharplink-gaming" ? "2026-12-15" : report.lastReviewed === "8 December 2026" ? "2026-12-08" : "2026-09-30",
+      dateModified: report.lastReviewed === "15 December 2026" ? "2026-12-15" : report.lastReviewed === "8 December 2026" ? "2026-12-08" : "2026-09-30",
       author: { "@type": "Organization", name: "DATX", url: baseUrl },
       publisher: {
         "@type": "Organization",

@@ -47,6 +47,186 @@ export type CompanyReport = {
 };
 
 export const companyReports: Record<string, CompanyReport> = {
+  evernorth: {
+    "slug": "evernorth",
+    "companyName": "Evernorth Holdings, Inc.",
+    "ticker": "XRPN",
+    "exchange": "NASDAQ",
+    "country": "United States",
+    "treasuryModel": "XRP treasury and institutional deployment",
+    "primaryAsset": "XRP",
+    "lastReviewed": "15 December 2026",
+    "score": 66,
+    "maxScore": 100,
+    "grade": "B",
+    "confidence": 3,
+    "disclaimer": "The DATX Treasury Quality Score evaluates treasury strategy quality and resilience. This assessment does not predict equity performance or provide investment advice.",
+    "reviewNotice": "The approximately 473 million XRP balance is issuer-reported as of the October 9 closing. The September 30 pro forma cash figure is a transaction illustration. Gross proceeds and pro forma cash are separate measures.",
+    "sources": [
+      {
+        "label": "Evernorth combination closing announcement",
+        "url": "https://www.nasdaq.com/press-release/evernorth-completes-business-combination-armada-acquisition-corp-ii-2026-10-09",
+        "date": "9 Oct 2026"
+      },
+      {
+        "label": "Institutional deployment announcement",
+        "url": "https://www.nasdaq.com/press-release/evernorth-begin-deploying-473-million-xrp-treasury-ripple-kraken-coinbase-and-bitgo",
+        "date": "14 Oct 2026"
+      },
+      {
+        "label": "Evernorth September quarter Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/2092592/000162828026073871/xrpn-20260930.htm",
+        "date": "Nov 2026"
+      },
+      {
+        "label": "Merger pro forma financials, Form 8-K/A exhibit",
+        "url": "https://www.sec.gov/Archives/edgar/data/2092592/000162828026074319/evernorth-proforma20260930.htm",
+        "date": "17 Nov 2026"
+      },
+      {
+        "label": "Evernorth SEC prospectus",
+        "url": "https://www.sec.gov/Archives/edgar/data/2092592/000119312526425367/d184594d424b3.htm",
+        "date": "Nov 2026"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Treasury Rationale",
+        "title": "Treasury Rationale",
+        "max": 10,
+        "score": 9,
+        "assessment": "Clear XRP-per-share mandate",
+        "paragraphs": [
+          "Evernorth aims to grow attributable XRP per share and has defined yield per deployed token as an operating metric."
+        ],
+        "datxAssessment": "The objectives are measurable. Sustained performance after costs remains to be demonstrated."
+      },
+      {
+        "label": "Capital Structure",
+        "title": "Capital Structure",
+        "max": 10,
+        "score": 6,
+        "assessment": "Multiple share classes and potential dilution",
+        "paragraphs": [
+          "Class A and Class C shares, warrants and a $30 million senior convertible note complicate the capital structure. The note accrues interest at 4% per year, payable in kind."
+        ],
+        "datxAssessment": "Paying interest in kind reduces immediate cash outflow while increasing the senior claim. Warrants and conversion can dilute common holders."
+      },
+      {
+        "label": "Funding & Capital Markets",
+        "title": "Funding & Capital Markets",
+        "max": 10,
+        "score": 8,
+        "assessment": "Demonstrated launch funding",
+        "paragraphs": [
+          "Evernorth announced approximately $300 million of gross cash proceeds at the business combination."
+        ],
+        "datxAssessment": "The closing establishes funding access. Repeat fundraising on favorable terms remains unproven."
+      },
+      {
+        "label": "Operating Business Strength",
+        "title": "Operating Business Strength",
+        "max": 10,
+        "score": 3,
+        "assessment": "Early-stage treasury operations",
+        "paragraphs": [
+          "Evernorth used $1.7 million of operating cash in the nine months to September 30, before the business combination. Its announced deployment program has a limited disclosed record of recurring income."
+        ],
+        "datxAssessment": "The operating business offers little demonstrated independent support for the treasury."
+      },
+      {
+        "label": "Liquidity & Resilience",
+        "title": "Liquidity & Resilience",
+        "max": 20,
+        "score": 13,
+        "assessment": "Pro forma liquidity with limited current visibility",
+        "paragraphs": [
+          "The September 30 merger pro forma modeled $76.0 million of cash, including transaction adjustments. A newer actual cash balance and a breakdown of immediately available XRP were unavailable for this review."
+        ],
+        "datxAssessment": "The launch financing adds flexibility. Concentration in XRP and potential deployment restrictions limit the resilience score."
+      },
+      {
+        "label": "Governance & Risk Controls",
+        "title": "Governance & Risk Controls",
+        "max": 15,
+        "score": 9,
+        "assessment": "Named institutional partners and concentrated influence",
+        "paragraphs": [
+          "Evernorth named Ripple, Kraken, Coinbase and BitGo as execution partners. Major backers have significant voting positions, and the deal disclosures identify related-party arrangements."
+        ],
+        "datxAssessment": "The partner disclosures help identify counterparties. Voting concentration and related-party arrangements make independent oversight important."
+      },
+      {
+        "label": "Execution & Transparency",
+        "title": "Execution & Transparency",
+        "max": 15,
+        "score": 11,
+        "assessment": "Completed listing and disclosed launch reserve",
+        "paragraphs": [
+          "Evernorth closed its combination on October 9, announced about 473 million XRP and began trading October 12. It announced phased institutional deployment on October 14."
+        ],
+        "datxAssessment": "The closing balance is the latest full issuer total identified for this review. Amounts deployed, realized yield and withdrawal terms are important next disclosures."
+      },
+      {
+        "label": "Shareholder Alignment",
+        "title": "Shareholder Alignment",
+        "max": 10,
+        "score": 7,
+        "assessment": "Explicit XRP-per-share metric",
+        "paragraphs": [
+          "Evernorth defines its main KPI as attributable XRP divided by outstanding Class A and Class C common shares."
+        ],
+        "datxAssessment": "A same-date fully diluted reconciliation would show the impact of warrants and the note. A verified current fully diluted XRP-per-share figure was unavailable."
+      }
+    ],
+    "obsSubcategories": [
+      {
+        "label": "Profitability & Cash Generation",
+        "max": 3,
+        "score": 0,
+        "explanation": "Pre-close operating cash flow was negative."
+      },
+      {
+        "label": "Strategic Fit",
+        "max": 3,
+        "score": 2,
+        "explanation": "Planned deployment is consistent with the XRP strategy. The return record is limited."
+      },
+      {
+        "label": "Business Diversification",
+        "max": 2,
+        "score": 0,
+        "explanation": "Operating plans center on the XRP ecosystem."
+      },
+      {
+        "label": "Operating Track Record",
+        "max": 2,
+        "score": 1,
+        "explanation": "The company completed its listing in October and has a short public operating history."
+      }
+    ],
+    "verdict": {
+      "summary": "A clear XRP mandate with a short public operating record.",
+      "paragraphs": [
+        "Evernorth earns 66/100 for a clear XRP-per-share mandate, demonstrated access to launch capital and named institutional partners. Concentration in XRP and limited evidence on realized yield and current liquidity constrain the score."
+      ]
+    },
+    "strengths": [
+      "Clear attributable XRP-per-share objective.",
+      "Demonstrated launch funding.",
+      "Named institutional execution partners."
+    ],
+    "risks": [
+      "XRP concentration and limited public operating history.",
+      "Convertible debt and warrants can dilute common equity.",
+      "Limited disclosure of current deployable reserves and realized yield."
+    ],
+    "improvements": [
+      "Reconcile attributable XRP, unrestricted cash and diluted shares at the same date.",
+      "Report deployment, withdrawal terms and realized yield after costs.",
+      "Explain the per-share effects of conversions, warrant exercises and future financing."
+    ]
+  },
   "sharplink-gaming": {
     "slug": "sharplink-gaming",
     "companyName": "Sharplink, Inc.",
