@@ -33,6 +33,7 @@ const publishedReports = [
   { name: "Strategy", slug: "strategy" },
   { name: "BitMine", slug: "bitmine-immersion" },
   { name: "Strive", slug: "strive" },
+  { name: "Sharplink", slug: "sharplink-gaming" },
   { name: "DigitalX", slug: "digitalx" },
   { name: "Metaplanet", slug: "metaplanet" },
   { name: "gumi Inc.", slug: "gumi" },
@@ -923,7 +924,8 @@ function ScorecardModal({
     company.slug === "metaplanet" ||
     company.slug === "gumi" ||
     company.slug === "bitmine-immersion" ||
-    company.slug === "strive"
+    company.slug === "strive" ||
+    company.slug === "sharplink-gaming"
       ? `${basePath}/companies/${company.slug}`
       : undefined;
 

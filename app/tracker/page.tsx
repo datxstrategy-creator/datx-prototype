@@ -17,6 +17,7 @@ const publishedReports = [
   { name: "Strategy", slug: "strategy" },
   { name: "BitMine", slug: "bitmine-immersion" },
   { name: "Strive", slug: "strive" },
+  { name: "Sharplink", slug: "sharplink-gaming" },
   { name: "DigitalX", slug: "digitalx" },
   { name: "Metaplanet", slug: "metaplanet" },
   { name: "gumi Inc.", slug: "gumi" },
@@ -325,7 +326,7 @@ const companies: CompanyRecord[] = [
   },
   {
     slug: "sharplink-gaming",
-    name: "SharpLink Gaming",
+    name: "Sharplink, Inc.",
     ticker: "SBET",
     exchange: "NASDAQ",
     country: "United States",
@@ -333,7 +334,7 @@ const companies: CompanyRecord[] = [
     assetLabel: "ETH",
     holdingsAsOf: "2 Nov 2026",
     holdingInputs: {"ETH": 895117},
-    dataNote: "Uses the issuer’s November 2 treasury balance.",
+    dataNote: "Uses the issuer’s November 2 ETH-equivalent balance, including staking tokens and fund exposure.",
     holdings: "≈ 895,117 ETH",
     treasuryNav: "≈ $1.52B",
     treasuryNavValue: 1.522969966,
@@ -343,7 +344,31 @@ const companies: CompanyRecord[] = [
     marketCapAsOf: "1 Dec 2026",
     marketCapSource: "https://stockanalysis.com/stocks/sbet/market-cap/",
     model: "Ethereum treasury vehicle",
-    rating: { status: "pending" },
+    rating: {
+      "status": "rated",
+      "score": 77,
+      "grade": "B+",
+      "confidence": 4,
+      "lastReviewed": "15 December 2026",
+      "analystSummary": "Sharplink earns 77/100 for a clear Ethereum mandate, low reported liabilities, and demonstrated staking execution. Its main weaknesses are concentration in ETH and the time and restrictions involved in redeeming deployed assets.",
+      "treasuryModel": "Ethereum treasury with native and liquid staking",
+      "strengths": [
+        "Clear ETH treasury mandate and per-share growth objective.",
+        "Low reported liabilities with no preferred shares outstanding at quarter-end.",
+        "Breakdown of native ETH, staking tokens and fund exposure."
+      ],
+      "risks": [
+        "Liquidity depends on withdrawal queues, contract terms and protocol conditions.",
+        "Staking drives most revenue and cash declined between June and September.",
+        "Common issuance, warrants and related-party deployments require ongoing oversight."
+      ],
+      "improvements": [
+        "Publish a regular reconciliation of immediately available, staked, restricted and fund-held ETH exposure.",
+        "Report same-date fully diluted ETH per share and show the effects of issuance and repurchases.",
+        "Disclose how much staking revenue converts to cash after costs."
+      ],
+      categories: categories([9, 9, 7, 6, 15, 11, 12, 8]),
+    },
     sources: [
       {
         label: "Sharplink third-quarter results",

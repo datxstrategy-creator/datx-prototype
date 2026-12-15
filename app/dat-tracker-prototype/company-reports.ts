@@ -47,6 +47,181 @@ export type CompanyReport = {
 };
 
 export const companyReports: Record<string, CompanyReport> = {
+  "sharplink-gaming": {
+    "slug": "sharplink-gaming",
+    "companyName": "Sharplink, Inc.",
+    "ticker": "SBET",
+    "exchange": "NASDAQ",
+    "country": "United States",
+    "treasuryModel": "Ethereum treasury with native and liquid staking",
+    "primaryAsset": "ETH",
+    "lastReviewed": "15 December 2026",
+    "score": 77,
+    "maxScore": 100,
+    "grade": "B+",
+    "confidence": 4,
+    "disclaimer": "The DATX Treasury Quality Score evaluates the quality and resilience of a digital asset treasury strategy. This assessment does not predict equity performance or provide investment advice.",
+    "reviewNotice": "Holdings reflect issuer-reported ETH equivalents as of November 2. Cash and liability figures are as of September 30. The November 19–20 buyback was disclosed separately on November 23.",
+    "sources": [
+      {
+        "label": "Q3 2026 Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226050483/form10-q.htm",
+        "date": "6 Nov 2026"
+      },
+      {
+        "label": "Q3 earnings and treasury update",
+        "url": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226050719/ex99-1.htm",
+        "date": "9 Nov 2026"
+      },
+      {
+        "label": "Q2 earnings and financing update",
+        "url": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226036741/ex99-1.htm",
+        "date": "10 Aug 2026"
+      },
+      {
+        "label": "November repurchase announcement",
+        "url": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226053652/ex99-1.htm",
+        "date": "23 Nov 2026"
+      }
+    ],
+    "categories": [
+      {
+        "label": "Treasury Rationale",
+        "title": "Treasury Rationale",
+        "max": 10,
+        "score": 9,
+        "assessment": "Clear ETH mandate",
+        "paragraphs": [
+          "Sharplink’s strategy combines ETH accumulation, staking, and growth in ETH per share."
+        ],
+        "datxAssessment": "The mandate is clear. Additional onchain deployments require separate judgments about risk and return."
+      },
+      {
+        "label": "Capital Structure",
+        "title": "Capital Structure",
+        "max": 10,
+        "score": 9,
+        "assessment": "Low reported liabilities",
+        "paragraphs": [
+          "September liabilities were $6.1 million, with no preferred shares outstanding."
+        ],
+        "datxAssessment": "The balance sheet had few reported senior claims. Common issuance and outstanding warrants can dilute shareholders."
+      },
+      {
+        "label": "Funding & Capital Markets",
+        "title": "Funding & Capital Markets",
+        "max": 10,
+        "score": 7,
+        "assessment": "Demonstrated access to equity",
+        "paragraphs": [
+          "June’s $75 million common equity and warrant offering demonstrated funding access. An at-the-market program adds flexibility."
+        ],
+        "datxAssessment": "The economics of new equity issuance depend on the price received relative to NAV and the value of any warrants issued."
+      },
+      {
+        "label": "Operating Business Strength",
+        "title": "Operating Business Strength",
+        "max": 10,
+        "score": 6,
+        "assessment": "Revenue concentrated in staking",
+        "paragraphs": [
+          "Staking contributed $13.1 million of Q3 revenue of $13.5 million. The legacy affiliate segment posted a small pre-tax operating loss. Crypto gains were the main driver of reported Q3 net income of $751.4 million."
+        ],
+        "datxAssessment": "The underlying business provides limited independent cash support. Track how much staking revenue converts to cash after costs."
+      },
+      {
+        "label": "Liquidity & Resilience",
+        "title": "Liquidity & Resilience",
+        "max": 20,
+        "score": 15,
+        "assessment": "Cash cushion with redemption constraints",
+        "paragraphs": [
+          "Cash declined from $56.195 million at June 30 to $47.902 million at September 30, against $6.078 million of current liabilities. The Galaxy fund had $88.822 million of unfunded commitment at September 30, to be met with ETH-related collateral under the disclosed terms."
+        ],
+        "datxAssessment": "Validator queues, protocol rules and contractual commitments can delay access to ETH. Management estimated a material portion could be converted to cash within about 30 days and its entire staking portfolio within about 90 days under then-current conditions."
+      },
+      {
+        "label": "Governance & Risk Controls",
+        "title": "Governance & Risk Controls",
+        "max": 15,
+        "score": 11,
+        "assessment": "Disclosed controls and related-party exposure",
+        "paragraphs": [
+          "Management assessed disclosure controls as effective at September 30. The Linea deployment involves related parties."
+        ],
+        "datxAssessment": "The treasury requires oversight of related-party terms, custody, smart contracts, and counterparties."
+      },
+      {
+        "label": "Execution & Transparency",
+        "title": "Execution & Transparency",
+        "max": 15,
+        "score": 12,
+        "assessment": "Detailed composition and uneven reporting cadence",
+        "paragraphs": [
+          "Sharplink reported 895,117 ETH equivalents on November 2, comprising 603,953 native ETH and 291,164 ETH equivalents from LsETH, weETH and wstETH. The total includes exposure to 8,054 wstETH units held by the Galaxy fund."
+        ],
+        "datxAssessment": "Reported exposure increased by 2,409 ETH equivalents from September 30. The totals include redemption-equivalent values. The issuer did not fully attribute the change. A more frequent breakdown of immediately redeemable reserves would improve monitoring."
+      },
+      {
+        "label": "Shareholder Alignment",
+        "title": "Shareholder Alignment",
+        "max": 10,
+        "score": 8,
+        "assessment": "Buybacks support the per-share objective",
+        "paragraphs": [
+          "Sharplink bought back 2,060,801 shares for about $10 million on November 19–20. September 30 exposure was 0.004109 ETH equivalents per basic share using 217,267,066 common shares outstanding on that date."
+        ],
+        "datxAssessment": "The buyback supports the stated ETH-per-share objective. A post-buyback cash balance and a same-date fully diluted ETH-per-share figure were unavailable for this review. Evaluate the cash cost alongside warrants and future issuance."
+      }
+    ],
+    "obsSubcategories": [
+      {
+        "label": "Profitability & Cash Generation",
+        "max": 3,
+        "score": 1,
+        "explanation": "Consolidated operating activities used $25.1 million in the first nine months of 2026."
+      },
+      {
+        "label": "Strategic Fit",
+        "max": 3,
+        "score": 3,
+        "explanation": "Staking generates revenue directly from assets held under the Ethereum treasury mandate."
+      },
+      {
+        "label": "Business Diversification",
+        "max": 2,
+        "score": 1,
+        "explanation": "Affiliate marketing provides a separate line of business, but the segment reported a Q3 pre-tax operating loss."
+      },
+      {
+        "label": "Operating Track Record",
+        "max": 2,
+        "score": 1,
+        "explanation": "Sharplink adopted its ETH treasury strategy in June 2025, leaving a short record across market conditions."
+      }
+    ],
+    "verdict": {
+      "summary": "A productive Ethereum treasury with limited independent cash generation.",
+      "paragraphs": [
+        "Sharplink earns 77/100 for a clear Ethereum mandate, low reported liabilities, and demonstrated staking execution. Its main weaknesses are concentration in ETH and the time and restrictions involved in redeeming deployed assets."
+      ]
+    },
+    "strengths": [
+      "Clear ETH treasury mandate and per-share growth objective.",
+      "Low reported liabilities with no preferred shares outstanding at quarter-end.",
+      "Breakdown of native ETH, staking tokens and fund exposure."
+    ],
+    "risks": [
+      "Liquidity depends on withdrawal queues, contract terms and protocol conditions.",
+      "Staking drives most revenue and cash declined between June and September.",
+      "Common issuance, warrants and related-party deployments require ongoing oversight."
+    ],
+    "improvements": [
+      "Publish a regular reconciliation of immediately available, staked, restricted and fund-held ETH exposure.",
+      "Report same-date fully diluted ETH per share and show the effects of issuance and repurchases.",
+      "Disclose how much staking revenue converts to cash after costs."
+    ]
+  },
   strive: {
     "slug": "strive",
     "companyName": "Strive, Inc.",
