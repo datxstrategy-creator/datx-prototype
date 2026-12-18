@@ -17,16 +17,17 @@ function HeroSection() {
       <div className="container-frame relative flex min-h-[520px] items-center pb-14 pt-28 sm:min-h-[560px] lg:min-h-[620px]">
         <div className="w-full max-w-5xl">
           <h1 className="max-w-4xl text-4xl font-light tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Digital asset treasury assessments for public companies
+            Make a digital asset treasury decision your board can defend.
           </h1>
           <p className="mt-8 max-w-3xl text-base leading-8 text-slate-200 sm:text-lg">
-            DATX helps boards and management teams evaluate whether a digital
-            asset treasury strategy is suitable, defensible, and executable
-            before capital is put at risk.
+            Independent digital asset treasury assessments for public companies.
+            Understand whether your balance sheet, governance and liquidity can
+            support a proposed strategy before capital is committed.
           </p>
           <p className="mt-5 max-w-3xl text-base leading-8 text-datx-mist sm:text-lg">
-            We assess treasury readiness, governance risk, allocation scenarios,
-            and investor positioning.
+            Identify constraints, compare allocation scenarios, and prepare the
+            questions your board needs answered—including reasons to defer
+            further evaluation.
           </p>
           <div className="mt-11 flex flex-col gap-4 sm:flex-row">
             <a className="button-primary" href="#assessment">
@@ -36,7 +37,7 @@ function HeroSection() {
               className="button-secondary gap-2"
               href="https://www.datxstrategy.com/tracker/companies/strategy"
             >
-              View Full TQS Report
+              View Public TQS Report
             </a>
           </div>
         </div>
@@ -57,18 +58,23 @@ function AssessmentSection() {
               Request a DATX Treasury Assessment
             </h2>
             <p className="body-copy mt-6">
-              Evaluate whether your company may be suitable for a structured
-              digital asset treasury strategy.
+              Tell us what your board is evaluating. We can discuss the scope of
+              an independent assessment covering treasury suitability,
+              governance, liquidity and risk before any commitment.
             </p>
             <div className="mt-10 flex flex-col gap-4 sm:flex-row">
               <a
                 className="button-primary"
-                href="mailto:chrisnakayama@datxstrategy.com"
+                href="mailto:chrisnakayama@datxstrategy.com?subject=DATX%20Treasury%20Assessment%20Inquiry&body=Company%20and%20ticker%3A%0D%0ARole%3A%0D%0ATreasury%20question%20or%20objective%3A%0D%0AExpected%20decision%20timeline%3A%0D%0A"
               >
-                Request Treasury Assessment
+                Discuss a Treasury Assessment
               </a>
             </div>
-            <p className="mt-6 text-sm leading-6 text-slate-400">
+            <p className="mt-5 text-sm leading-6 text-slate-400">
+              A brief overview is enough to begin. Please do not include
+              confidential financial information in your initial email.
+            </p>
+            <p className="mt-3 text-sm leading-6 text-slate-400">
               Direct contact:{" "}
               <a
                 className="text-datx-accent transition-colors hover:text-white"
