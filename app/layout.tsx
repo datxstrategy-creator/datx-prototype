@@ -9,6 +9,9 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
+  other: {
+    "business-profile-verification": "M_rUl8F6fubI5d6dJYM4Nq6DJOFAZnFfvYqf4nYBWk4",
+  },
   title: "DATX | Digital Assets Treasury Platform",
   description:
     "Institutional-grade digital asset treasury strategy analysis for public companies.",
