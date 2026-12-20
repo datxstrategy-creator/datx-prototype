@@ -1944,7 +1944,7 @@ export function DatTrackerPrototype({
             ) : null}
           </div>
 
-          <TrackerAssessmentCta />
+          {!publicMode && <TrackerAssessmentCta />}
         </div>
       </section>
 

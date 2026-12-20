@@ -764,6 +764,31 @@ export default function TrackerPage() {
       </Suspense>
       <CorporateHoldings />
       <PrivateCompanyBenchmarks />
+      <section className="container-frame py-4 sm:py-6" aria-labelledby="treasury-assessment-title">
+        <div className="border border-datx-line border-t-2 border-t-datx-accent bg-[#07111d] p-5 shadow-panel sm:p-6">
+          <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+            <div className="max-w-4xl">
+              <p className="text-xs font-semibold uppercase tracking-[0.16em] text-datx-accent">
+                For Public &amp; Private Businesses
+              </p>
+              <h2 id="treasury-assessment-title" className="mt-2 text-xl font-light text-white sm:text-2xl">
+                Considering a digital asset treasury strategy?
+              </h2>
+              <p className="mt-3 text-sm leading-6 text-slate-300">
+                Request an independent DATX Treasury Assessment designed for publicly listed companies,
+                privately held corporations, family-owned businesses, SMEs and family offices.
+              </p>
+              <p className="mt-2 text-sm leading-6 text-slate-400">
+                Evaluate treasury rationale, capital structure, financial resilience, governance,
+                execution and long-term ownership alignment.
+              </p>
+            </div>
+            <a className="button-primary shrink-0 self-start lg:self-center" href="/#assessment">
+              Request Treasury Assessment →
+            </a>
+          </div>
+        </div>
+      </section>
       <section id="holdings-sources" className="container-frame scroll-mt-24 pb-8" aria-labelledby="holdings-sources-heading">
         <details className="border border-datx-line bg-datx-panel/60 p-5">
           <summary id="holdings-sources-heading" className="cursor-pointer text-sm font-semibold text-white">
