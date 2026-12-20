@@ -2,10 +2,12 @@ import data from "@/scripts/private-company-benchmarks.json";
 
 type Row = (typeof data.rows)[number];
 
-function estimatedValue(row: Row) {
-  if (row.historical) return "—";
-  const value = row.btc * data.btcPriceUsd;
+function usd(value: number) {
   return value >= 1e9 ? "$" + (value / 1e9).toFixed(2) + "B" : "$" + (value / 1e6).toFixed(2) + "M";
+}
+
+function estimatedValue(row: Row) {
+  return row.historical ? "—" : usd(row.btc * data.btcPriceUsd);
 }
 
 function Sources({ row }: { row: Row }) {
@@ -17,6 +19,9 @@ function Sources({ row }: { row: Row }) {
 }
 
 export function PrivateCompanyBenchmarks() {
+  const valuedRows = data.rows.filter((row) => !row.historical);
+  const btc = valuedRows.reduce((sum, row) => sum + row.btc, 0);
+  const total = btc * data.btcPriceUsd;
   return (
     <section id="private-company-benchmarks" className="container-frame scroll-mt-24 py-4 sm:py-6" aria-labelledby="private-company-benchmarks-title">
       <div id="tether" className="scroll-mt-24 border border-datx-line bg-[#07111d] shadow-panel">
@@ -26,6 +31,12 @@ export function PrivateCompanyBenchmarks() {
             <p className="text-xs text-slate-400">{data.rows.length} companies · Disclosures reviewed: {data.reviewDate}</p>
           </div>
           <p className="mt-2 text-sm leading-6 text-slate-300">Selected privately held companies with disclosed digital asset reserves or historical treasury positions.</p>
+          <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-slate-400">
+            <p><span className="font-mono font-semibold text-datx-accent">≈ {usd(total)}</span> estimated tracked asset value</p>
+            <p><span className="font-mono font-semibold text-white">≈ {btc.toLocaleString("en-US", { maximumFractionDigits: 2 })} BTC</span> disclosed holdings</p>
+            <p>Valuation: {data.priceDate}</p>
+          </div>
+          <p className="mt-2 text-xs text-slate-400">Includes Tether’s mixed reserve estimate; excludes historical-only holdings. Based on {valuedRows.length} companies.</p>
         </div>
         <div className="hidden overflow-x-auto lg:block">
           <table className="w-full min-w-[1000px] border-collapse text-left text-sm">
@@ -64,7 +75,7 @@ export function PrivateCompanyBenchmarks() {
           ))}
         </div>
         <div className="border-t border-datx-line p-4 text-xs leading-5 text-slate-400 sm:p-5">
-          <p>Illustrative BTC values use the <a className="text-datx-accent hover:underline" href={data.priceSource}>{data.priceDate} price snapshot</a> ($44,053/BTC) applied to last disclosed quantities; they do not confirm current holdings. No current valuation is assigned to the historical Stone Ridge position. Mixed reserve liabilities and differing disclosure dates prevent a meaningful combined total. These benchmarks are excluded from public-company aggregates, mNAV and TQS.</p>
+          <p>Illustrative BTC values use the <a className="text-datx-accent hover:underline" href={data.priceSource}>{data.priceDate} price snapshot</a> ({data.btcPriceUsd.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 })}/BTC) applied to last disclosed quantities; they do not confirm current holdings. No current valuation is assigned to the historical Stone Ridge position. The aggregate is an indicative gross value of non-historical disclosed balances, including Tether’s reserve-backed BTC; it is not a combined corporate treasury NAV, unencumbered asset balance, or same-date holdings measure. These benchmarks are excluded from public-company aggregates, mNAV and TQS.</p>
           <details className="mt-3" id="private-holdings-qualifications">
             <summary className="cursor-pointer text-datx-accent">Holdings qualifications</summary>
             <ul className="mt-2 space-y-2">{data.rows.map((row) => <li key={row.slug}><span className="font-semibold text-slate-200">{row.name}:</span> {row.note}</li>)}</ul>
