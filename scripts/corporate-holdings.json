@@ -1,0 +1,135 @@
+{
+  "reviewDate": "20 Dec 2026",
+  "valuationDate": "18 Dec 2026",
+  "valuationTime": "14:02 UTC",
+  "priceSource": "https://techupscale.com/crypto-market-watch-december-18-2026-bitcoin-at-44053-down-3-0-in-24-hours/",
+  "prices": {
+    "BTC": 44053,
+    "ETH": 1424.61
+  },
+  "marketCapDate": "18 Dec 2026",
+  "scope": "Directly held, disclosed BTC and ETH investment holdings only; excludes customer, borrowed, operational, ETF and unspecified holdings.",
+  "rows": [
+    {
+      "slug": "coinbase",
+      "name": "Coinbase Global",
+      "industry": "Crypto exchange",
+      "ticker": "COIN",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "holdingsAsOf": "30 Sep 2026",
+      "holdings": {
+        "BTC": 17954,
+        "ETH": 152649
+      },
+      "marketCapUsd": 24800000000,
+      "source": {
+        "label": "SEC Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/coin-20260930.htm",
+        "date": "29 Oct 2026"
+      },
+      "marketCapSource": "https://stockanalysis.com/stocks/coin/market-cap/",
+      "note": "Investment holdings only. Other investment crypto assets had a reported fair value of $313.966M on 30 Sep; excluded from this estimate because native units were not itemized. Includes some restricted investment assets."
+    },
+    {
+      "slug": "spacex",
+      "name": "SpaceX",
+      "industry": "Aerospace & satellite communications",
+      "ticker": "SPCX",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "holdingsAsOf": "30 Sep 2026",
+      "holdings": {
+        "BTC": 18712
+      },
+      "marketCapUsd": 2090000000000,
+      "source": {
+        "label": "SEC Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+        "date": "22 Oct 2026"
+      },
+      "marketCapSource": "https://stockanalysis.com/stocks/spcx/market-cap/",
+      "note": "Issuer-reported Bitcoin position."
+    },
+    {
+      "slug": "tesla",
+      "name": "Tesla",
+      "industry": "Automotive & energy",
+      "ticker": "TSLA",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "holdingsAsOf": "30 Sep 2026",
+      "holdings": {
+        "BTC": 11509
+      },
+      "marketCapUsd": 1555000000000,
+      "source": {
+        "label": "SEC Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm",
+        "date": "22 Oct 2026"
+      },
+      "marketCapSource": "https://ycharts.com/companies/TSLA/market_cap",
+      "note": "Bitcoin comprises the majority of disclosed digital assets; other unspecified assets are excluded."
+    },
+    {
+      "slug": "block",
+      "name": "Block",
+      "industry": "Financial technology & payments",
+      "ticker": "XYZ",
+      "exchange": "NYSE",
+      "country": "United States",
+      "holdingsAsOf": "30 Sep 2026",
+      "holdings": {
+        "BTC": 9237
+      },
+      "marketCapUsd": 44930000000,
+      "source": {
+        "label": "SEC Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/xyz-20260930.htm",
+        "date": "3 Nov 2026"
+      },
+      "marketCapSource": "https://stockanalysis.com/stocks/xyz/statistics/",
+      "note": "Approximate BTC units held for long-term investment. Cash App operating and customer balances are excluded."
+    },
+    {
+      "slug": "alliance-resource",
+      "name": "Alliance Resource Partners",
+      "industry": "Energy & natural resources",
+      "ticker": "ARLP",
+      "exchange": "NASDAQ",
+      "country": "United States",
+      "holdingsAsOf": "30 Sep 2026",
+      "holdings": {
+        "BTC": 673.14
+      },
+      "marketCapUsd": 2880000000,
+      "source": {
+        "label": "SEC Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926123864/arlp-20260930x10q.htm",
+        "date": "6 Nov 2026"
+      },
+      "marketCapSource": "https://stockanalysis.com/stocks/arlp/statistics/",
+      "note": "Consolidated BTC balance; subsidiary Bitiki mines Bitcoin as an ancillary activity."
+    },
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "industry": "Design software",
+      "ticker": "FIG",
+      "exchange": "NYSE",
+      "country": "United States",
+      "holdingsAsOf": "30 Sep 2026",
+      "holdings": {
+        "BTC": 173
+      },
+      "marketCapUsd": 7880000000,
+      "source": {
+        "label": "SEC Form 10-Q",
+        "url": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026070272/fig-20260930.htm",
+        "date": "4 Nov 2026"
+      },
+      "marketCapSource": "https://stockanalysis.com/stocks/fig/market-cap/",
+      "note": "Approximate direct BTC units. A separate Bitcoin ETF had a reported fair value of $70.278M on 30 Sep; excluded from direct holdings. USDC cash holdings excluded."
+    }
+  ]
+}

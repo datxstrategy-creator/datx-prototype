@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import snapshot from "@/scripts/approved-snapshot.json";
+import { CorporateHoldings } from "./corporate-holdings";
 import { Suspense } from "react";
 import { SiteFooter } from "@/components/site-footer";
 import {
@@ -760,6 +761,7 @@ export default function TrackerPage() {
       >
         <DatTrackerPrototype basePath="/tracker" companies={companies} publicMode snapshotDates={{ date: snapshot.date, priceDate: snapshot.priceDate }} />
       </Suspense>
+      <CorporateHoldings />
       <section id="holdings-sources" className="container-frame pb-8" aria-labelledby="holdings-sources-heading">
         <details className="border border-datx-line bg-datx-panel/60 p-5">
           <summary id="holdings-sources-heading" className="cursor-pointer text-sm font-semibold text-white">
