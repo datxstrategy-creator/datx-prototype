@@ -1571,7 +1571,13 @@ export function DatTrackerPrototype({
               aria-label="Tracker resources"
               className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-datx-line pt-4 text-sm"
             >
-              <a className="text-datx-accent transition hover:text-white" href="#holdings-sources">Holdings sources</a>
+              <a className="text-datx-accent transition hover:text-white" href="#treasury-companies">Treasury companies ↓</a>
+              <a className="text-datx-accent transition hover:text-white" href="#corporate-holdings">Corporate holdings (CDAS) ↓</a>
+              <a className="text-datx-accent transition hover:text-white" href="#private-company-benchmarks">Private-company benchmarks ↓</a>
+              <a className="text-datx-accent transition hover:text-white" href="#holdings-sources" onClick={() => {
+                const details = document.querySelector<HTMLDetailsElement>("#holdings-sources details");
+                if (details) details.open = true;
+              }}>Holdings sources ↓</a>
               <details>
                 <summary className="cursor-pointer text-datx-accent transition hover:text-white">
                   Published reports
@@ -1589,13 +1595,12 @@ export function DatTrackerPrototype({
                   ))}
                 </ul>
               </details>
-              <a className="text-datx-accent transition hover:text-white" href="#tether">Tether BTC comparison</a>
             </nav>
           ) : null}
         </div>
       </section>
 
-      <section className="container-frame py-1.5 sm:py-2">
+      <section id="treasury-companies" className="container-frame scroll-mt-24 py-1.5 sm:py-2">
         <div className="border border-datx-line bg-[#07111d] shadow-panel">
           <div className="border-b border-datx-line p-2.5">
             <div className="mb-2 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between">

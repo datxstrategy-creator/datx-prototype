@@ -33,7 +33,7 @@ export function CorporateHoldings() {
   const percentage = (row: HoldingRow) => (100 * assetValue(row) / row.marketCapUsd).toFixed(2) + "%";
 
   return (
-    <section id="corporate-holdings" className="container-frame py-4 sm:py-6" aria-labelledby="corporate-holdings-title">
+    <section id="corporate-holdings" className="container-frame scroll-mt-24 py-4 sm:py-6" aria-labelledby="corporate-holdings-title">
       <div className="border border-datx-line bg-[#07111d] shadow-panel">
         <div className="border-b border-datx-line p-4 sm:p-5">
           <div className="flex flex-wrap items-baseline justify-between gap-2">

@@ -1,0 +1,113 @@
+{
+  "reviewDate": "20 Dec 2026",
+  "priceDate": "18 Dec 2026",
+  "btcPriceUsd": 44053,
+  "priceSource": "https://techupscale.com/crypto-market-watch-december-18-2026-bitcoin-at-44053-down-3-0-in-24-hours/",
+  "rows": [
+    {
+      "slug": "tether",
+      "name": "Tether",
+      "industry": "Stablecoin issuance",
+      "btc": 150000,
+      "display": "≈ 150,000 BTC",
+      "asOf": "Reported 3 Nov 2026",
+      "status": "CEO estimate · mixed reserves",
+      "historical": false,
+      "note": "The CEO's approximate group-wide figure includes reserve Bitcoin. The 30 September BDO attestation reported $8.37B in Bitcoin backing USDT, implying about 100,060 BTC. This is included in, not additional to, the broader estimate. The location and availability of the remaining Bitcoin are not established.",
+      "sources": [
+        {
+          "label": "CEO disclosure coverage",
+          "url": "https://www.coindesk.com/business/2026/11/03/tether-holds-150-000-bitcoin-worth-usd11-5-billion-ceo-paolo-ardoino-says"
+        },
+        {
+          "label": "Q3 reserve attestation",
+          "url": "https://tether.io/news/tether-generates-1-5-billion-in-q3-net-operating-profit-as-reserve-buffer-doubles-to-almost-8-billion/"
+        }
+      ]
+    },
+    {
+      "slug": "strike",
+      "name": "Strike (Zap Solutions)",
+      "industry": "Bitcoin financial services",
+      "btc": 1530,
+      "display": "1,530 BTC",
+      "asOf": "Reported 19 Jan 2026",
+      "status": "CEO disclosure · unaudited",
+      "historical": false,
+      "note": "Jack Mallers disclosed the company treasury on his 19 January show, explaining that it accumulates BTC from business profits. Not customer assets; no more recent balance verified.",
+      "sources": [
+        {
+          "label": "CEO disclosure (53:48)",
+          "url": "https://www.youtube.com/watch?v=9u7dc0EiYzg&t=3228s"
+        },
+        {
+          "label": "Interview transcript",
+          "url": "https://summaraise.com/en/v/9u7dc0EiYzg/"
+        }
+      ]
+    },
+    {
+      "slug": "giga",
+      "name": "GIGA Inc.",
+      "industry": "Advanced manufacturing",
+      "btc": 1252,
+      "display": "1,252 BTC",
+      "asOf": "Reported 10 Mar 2026",
+      "status": "Company disclosure",
+      "historical": false,
+      "note": "GIGA's website reports 1,252 BTC. The March disclosure followed additional purchases; the company states that reserves are funded by operating cash flow rather than debt or dilution.",
+      "sources": [
+        {
+          "label": "Company treasury disclosure",
+          "url": "https://www.giga.us/"
+        },
+        {
+          "label": "March purchase coverage",
+          "url": "https://cryptobriefing.com/giga-inc-bitcoin-treasury-strategy/"
+        }
+      ]
+    },
+    {
+      "slug": "river",
+      "name": "River Financial",
+      "industry": "Bitcoin financial services",
+      "btc": 437,
+      "display": "437 BTC",
+      "asOf": "Reported 20 May 2026",
+      "status": "Reported corporate balance",
+      "historical": false,
+      "note": "The May report attributes 437 BTC to River's corporate balance sheet. River's own FY2025 financial report showed 478 BTC at year-end; the two observations have not been independently reconciled. Client custody reserves are excluded.",
+      "sources": [
+        {
+          "label": "May disclosed balance",
+          "url": "https://bitcointreasuries.net/news/river-discloses-437-btc-treasury"
+        },
+        {
+          "label": "FY2025 financials",
+          "url": "https://river.com/financials"
+        },
+        {
+          "label": "FY2025 report",
+          "url": "https://river.com/learn/files/river-financials-2025.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "stone-ridge",
+      "name": "Stone Ridge Holdings Group",
+      "industry": "Asset management & financial services",
+      "btc": 10000,
+      "display": "> 10,000 BTC",
+      "asOf": "13 Oct 2020",
+      "status": "Historical · current holdings unverified",
+      "historical": true,
+      "note": "NYDIG announced that its parent had acquired more than 10,000 BTC for its treasury in 2020. No newer comparable corporate holding disclosure verified; shown only as historical context, without a current valuation.",
+      "sources": [
+        {
+          "label": "NYDIG announcement",
+          "url": "https://www.prnewswire.com/news-releases/nydig-raises-50m-in-growth-equity-funding-nydig-parent-stone-ridge-holdings-group-announces-more-than-100m-in-bitcoin-as-primary-treasury-reserve-asset-301151162.html"
+        }
+      ]
+    }
+  ]
+}
